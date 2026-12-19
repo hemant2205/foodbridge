@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:5000/api/auth/register
+description: "Generated from cURL: curl --request POST 'http://localhost:5000/api/auth/register' --header 'Content-Type: application/json' --data '{\"name\":\"Green Leaf Restaurant\",\"email\":\"donor@example.com\",\"password\":\"FoodBridge@123\",\"role\":\"donor\",\"phone\":\"9876543210\",\"location\":\"Pune\"}'"
+url: http://localhost:5000/api/auth/login
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"ngo@example.com\",\r
+
+    \    \"password\": \"{{testPassword}}\"\r
+
+    }"
+auth:
+  type: noauth
+order: 1000
