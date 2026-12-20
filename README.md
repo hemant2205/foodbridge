@@ -1,5 +1,14 @@
 # FoodBridge – Surplus Food Donation Platform
+## Live Demo
 
+- **Live Application:** https://foodbridge-frontend-maav.onrender.com
+- **Backend API:** https://foodbridge-664w.onrender.com
+
+The frontend and backend are deployed on Render,
+with MongoDB Atlas for database management.
+
+Note: The backend may take 50 seconds or more
+to respond after a period of inactivity.
 ## Overview
 
 FoodBridge is a full-stack web application designed to reduce
